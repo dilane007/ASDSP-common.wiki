@@ -2,7 +2,7 @@ Welcome to the ASDSP-common wiki!
 # Scope
 * COP, AS-DSP
 * AS-DSP with MATLAB
-* * code libraries
+** code libraries
 * * ASDSP-common 
 
 
